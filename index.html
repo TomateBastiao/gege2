@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo-barra">
+    <h1>❤️ Nossa História de Amor ❤️</h1>
+</header>
+
+<main class="conteudo-principal">
+    <div class="container">
+
+        <div class="player-musica">
+                <p>🎵 Nossa Trilha Sonora</p>
+                <audio id="musica" controls>
+                    <source src="imagens/fadeophelia.mp3" type="audio/mpeg">
+                    Seu navegador não suporta áudio.
+                </audio>
+            </div>
+
+<h2>Juntos há</h2>
+
+<div id="contador">
+    <div class="tempo">
+        <span id="dias">00</span>
+        <p>Dias</p>
+    </div>
+    <div class="tempo">
+        <span id="horas">00</span>
+        <p>Horas</p>
+    </div>
+    <div class="tempo">
+        <span id="minutos">00</span>
+        <p>Minutos</p>
+    </div>
+    <div class="tempo">
+        <span id="segundos">00</span>
+        <p>Segundos</p>
+    </div>
+</div>
+
+<p class="data-inicio">Desde 30/11/2025</p>
+
+        <section class="memorias">
+    <div class="memorias-header">
+        <h2>Nossos Primeiros Momentos</h2>
+    </div>
+
+    <div class="mural-fotos">
+
+
+
+
+
+
+
+        <div class="foto-item">
+            <img src="imagens/anonovo2.jpeg" alt="Descrição da foto">
+            <p>Nosso primeiro Ano Novo ✨❤️</p>
+        </div>
+
+        <div class="foto-item">
+            <img src="praia/praia19.jpeg" alt="Descrição da foto">
+            <p>Nossa primeira viagem pra praia 🌊❤️</p>
+        </div>
+
+        <div class="foto-item">
+            <img src="imagens/carnaval20262.jpeg" alt="Descrição da foto">
+            <p>Nosso primeiro carnaval 🎭❤️</p>
+        </div>
+
+        <div class="card-adicionar">
+            <div class="circulo-plus">+</div>
+            <span>Em breve mais...</span>
+        </div>
+
+
+
+
+
+
+
+    </div>
+</section>
+
+    </div>
+
+    <section class="memorias">
+    <div class="memorias-header">
+        <h2 id="titulo-galeria">Nossas Memórias</h2>
+        <p id="subtitulo-galeria">Clique em uma pasta para ver as memórias</p>
+    </div>
+
+    <button id="btn-voltar" onclick="voltarParaPastas()" style="display: none;">← Voltar para Álbuns</button>
+
+
+
+
+
+
+    <div id="container-pastas" class="mural-fotos">
+        <div class="pasta-item" onclick="abrirAlbum('pedido')">
+            <div class="pasta-icone">💍</div>
+            <p>O pedido</p>
+        </div>
+                 <div class="pasta-item" onclick="abrirAlbum('Ano novo')">
+            <div class="pasta-icone">🎉</div>
+            <p>Ano Novo 2026</p>
+        </div>
+        <div class="pasta-item" onclick="abrirAlbum('praia')">
+            <div class="pasta-icone">☀️</div>
+            <p>Viagem pra praia</p>
+        </div>
+        <div class="pasta-item" onclick="abrirAlbum('carnaval')">
+            <div class="pasta-icone">🎭</div>
+            <p>Carnaval 2026</p>
+        </div>
+        <div class="pasta-item" onclick="abrirAlbum('fofinhas')">
+            <div class="pasta-icone">🥰</div>
+            <p>Fofinhas</p>
+        </div>
+        <div class="pasta-item" onclick="abrirAlbum('lazer')">
+            <div class="pasta-icone">🍃</div>
+            <p>Lazer</p>
+        </div>
+        <div class="pasta-item" onclick="abrirAlbum('bobeiras')">
+            <div class="pasta-icone">🤪</div>
+            <p>bobeiras</p>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <div id="container-fotos-internas" class="mural-fotos" style="display: none;">
+        </div>
+</section>
+
+</section>
+
+
+</main>
+    <script src="script.js"></script>
+
+    <div id="lightbox" class="lightbox" onclick="fecharZoom()">
+    <span class="fechar-zoom" onclick="fecharZoom()">&times;</span>
+    <div id="media-container"></div>
+    <div id="caption"></div>
+    </div>
+
+</body>
+</html>
+
+
+            

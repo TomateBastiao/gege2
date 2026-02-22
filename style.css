@@ -1,0 +1,432 @@
+/* Importando uma fonte mais moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    background: linear-gradient(to bottom, #b734a5, #6a014b); /* Degradê suave igual da imagem */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #2d3436;
+}
+
+h1 {
+    font-size: 2.2rem;
+    color: #2d3436;
+    margin-top: 30px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #2d3436;
+}
+
+/* Container principal dos cartões */
+#contador {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Para funcionar bem no celular */
+    margin-bottom: 40px;
+}
+
+/* Estilo geral de cada cartão */
+.tempo {
+    width: 160px;
+    height: 180px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; /* Alinhado à esquerda conforme a imagem */
+    padding-left: 25px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+/* Cores específicas de cada cartão (baseado na imagem) */
+.tempo:nth-child(1) { background-color: #ffeef2; color: #d63031; } /* Dias */
+.tempo:nth-child(2) { background-color: #f5eeff; color: #6c5ce7; } /* Horas */
+.tempo:nth-child(3) { background-color: #eef2ff; color: #0984e3; } /* Minutos */
+.tempo:nth-child(4) { background-color: #e0f7fa; color: #00b894; } /* Segundos */
+
+.tempo span {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.tempo p {
+    margin-top: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Texto de rodapé da data */
+.data-inicio {
+    margin-top: 30px;
+    color: #636e72;
+    font-size: 1.1rem;
+    text-align: center;
+    width: 100%;
+}
+
+/* Estilo das Fotos */
+.mural-fotos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.foto-item {
+    width: 250px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08); /* Sombra suave */
+    transition: transform 0.3s ease;
+}
+
+.foto-item:hover {
+    transform: translateY(-5px); /* Efeito de flutuar ao passar o mouse */
+}
+
+.foto-item img {
+    width: 100%;
+    height: 250px; /* Mantém todas as fotos do mesmo tamanho */
+    object-fit: cover; /* Corta a imagem para preencher o quadrado sem distorcer */
+}
+
+.foto-item p {
+    padding: 15px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #2d3436;
+    text-align: center;
+    margin: 0;
+}
+
+.player-musica {
+    background: #fff;
+    padding: 15px;
+    border-radius: 50px; /* Deixa arredondado */
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    display: inline-block;
+}
+
+.player-musica p {
+    margin: 0 0 10px 0;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Ajusta a largura do player padrão */
+audio {
+    height: 35px;
+    outline: none;
+}
+
+/* Estilo dos corações flutuantes */
+.coracao {
+    position: fixed;
+    top: -10vh; /* Começa fora da tela no topo */
+    font-size: 1.5rem;
+    color: #ff4081;
+    user-select: none;
+    pointer-events: none; /* Não atrapalha os cliques no site */
+    z-index: 9999;
+    animation: queda linear forwards;
+}
+
+@keyframes queda {
+    to {
+        transform: translateY(110vh) translateX(20px); /* Cai até o final */
+        opacity: 0;
+    }
+}
+
+body {
+    background: linear-gradient(to bottom, #ffffff, #e7b0db);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0; /* Remove o padding do body para a barra encostar nas bordas */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #2d3436;
+}
+
+/* A barra superior branca */
+.topo-barra {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Sombra leve embaixo da barra */
+    margin-bottom: 40px;
+}
+
+.topo-barra h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+/* Container para o restante do conteúdo */
+.conteudo-principal {
+    display: flex;
+    flex-direction: column; /* Alinha os itens em coluna (um embaixo do outro) */
+    align-items: center;    /* Centraliza horizontalmente */
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Centraliza o player de música */
+.player-musica {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px; /* Espaço entre a música e o "Juntos há" */
+}
+
+/* Estilo do "Juntos há" */
+h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 20px 0; /* Espaçamento em cima e embaixo */
+    text-align: center;
+}
+
+.pasta-item {
+    width: 200px;
+    height: 200px;
+    background: #ffffff;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+    border: 2px solid #f3f0ff;
+}
+
+.pasta-item:hover {
+    transform: scale(1.05);
+    border-color: #6c5ce7;
+}
+
+.pasta-icone {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+#btn-voltar {
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* O fundo do Lightbox */
+.lightbox {
+    display: none; /* Escondido por padrão */
+    position: fixed;
+    z-index: 20000; /* Fica acima de tudo, inclusive do header */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); /* Fundo preto 90% opaco */
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: zoom-out;
+}
+
+/* A imagem dentro do zoom */
+.lightbox-content {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+    animation: zoomAnim 0.3s ease; /* Animação de entrada */
+}
+
+/* Legenda da foto no zoom */
+#caption {
+    margin-top: 20px;
+    color: white;
+    font-size: 1.2rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Botão de fechar */
+.fechar-zoom {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@keyframes zoomAnim {
+    from {transform: scale(0.7); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+}
+
+.memorias-header {
+    width: 100%;
+    display: flex;
+    flex-direction: column; /* Coloca o título sobre o subtítulo */
+    align-items: center;    /* Centraliza horizontalmente no Flexbox */
+    text-align: center;     /* Garante que o texto em si fique centralizado */
+    margin-bottom: 30px;
+}
+
+.memorias-header h2 {
+    margin-bottom: 5px;
+    width: 100%;
+}
+
+.memorias-header p {
+    color: #636e72;
+    margin: 0;
+    width: 100%;
+    font-size: 1rem;
+}
+
+#btn-voltar {
+    display: none; /* Mantém oculto inicialmente */
+    margin: 0 auto 20px auto; /* O 'auto' nas laterais centraliza elementos do tipo block */
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.card-adicionar {
+    width: 250px;
+    background: #f0f0f0;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.card-adicionar:hover {
+    transform: translateY(-5px); /* Efeito de flutuar ao passar o mouse */
+}
+
+.card-adicionar img {
+    width: 100%;
+    height: 250px; /* Mantém todas as fotos do mesmo tamanho */
+    object-fit: cover; /* Corta a imagem para preencher o quadrado sem distorcer */
+}
+
+.card-adicionar p {
+    padding: 15px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #2d3436;
+    text-align: center;
+    margin: 0;
+}
+
+/* Especificamente para o vídeo dentro do zoom */
+#video-zoom {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 10px;
+    background-color: black; /* Ajuda a visualizar se o vídeo falhar */
+    display: none; /* Começa escondido, o JS vai mostrar */
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+/* Força a visibilidade quando o JS mudar o display */
+.lightbox video[style*="display: block"] {
+    width: auto;
+    height: auto;
+    min-width: 300px; /* Garante que ele não fique minúsculo */
+}
+
+
+#video-container {
+    width: 90%;
+    max-width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 20001; /* Garante que fique acima do fundo preto */
+}
+
+/* Container central */
+#media-container {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Regra única para fotos e vídeos no zoom */
+.media-zoom {
+    max-width: 90%;    /* Não deixa esticar nas laterais */
+    max-height: 80vh;   /* Não deixa ficar mais alto que a tela */
+    width: auto;        /* Mantém a proporção original */
+    height: auto;       /* Mantém a proporção original */
+    border-radius: 10px;
+    border: 4px solid white;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    background-color: #000; /* Fundo preto para o vídeo não "vazar" */
+}
+
+.btn-download-foto {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #ff4081; /* Rosa para combinar */
+    color: white !important;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-download-foto:hover {
+    background-color: #e91e63;
+    transform: scale(1.05);
+}
+
+/* Ajuste na legenda para suportar o botão embaixo */
+#caption {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    margin-top: 15px;
+}
